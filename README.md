@@ -38,6 +38,13 @@ This project performs Exploratory Data Analysis (EDA) and statistical hypothesis
 - Education and occupation show associations with repayment difficulties.
 - Statistical hypothesis testing helps validate observed patterns.
 
+## Dataset Download
+
+Due to GitHub file size limitations, the large datasets
+are stored in Google Drive.
+
+[Download Datasets](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
+
 ## Author
 **Mayur Shivaji Kakade**
 
